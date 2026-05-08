@@ -6,8 +6,8 @@
                 <div class="row g-4">
                     <div class="col-lg-3">
                         <a href="/">
-                            <h1 class="text-primary mb-0">Fruitables</h1>
-                            <p class="text-secondary mb-0">Sản phẩm tươi</p>
+                            <h1 class="text-primary mb-0">T-Sports</h1>
+                            <p class="text-secondary mb-0">Quần áo thể thao cao cấp</p>
                         </a>
                     </div>
                     <div style="margin-left: 650px;" class="col-lg-3">
@@ -28,9 +28,7 @@
                 <div class="col-lg-4 col-md-6">
                     <div class="footer-item">
                         <h4 class="text-light mb-3">Tại sao mọi người thích chúng tôi!</h4>
-                        <p class="mb-4">Chúng tôi luôn mang đến cho bạn những trái cây tươi ngon, chất lượng
-                            nhất. Được lựa chọn kỹ càng, nguồn gốc rõ ràng và an toàn cho
-                            sức khỏe. Giao hàng nhanh chóng và giá cả hợp lý.</p>
+                        <p class="mb-4">Chúng tôi cung cấp quần áo thể thao chất lượng cao với giá cạnh tranh. Mọi sản phẩm đều được chọn lọc kỹ càng từ những thương hiệu hàng đầu thế giới. Dịch vụ giao hàng nhanh, chu đáo và chính sách bảo hành uy tín là cam kết của chúng tôi.</p>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6">
@@ -65,7 +63,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    <span class="text-light"><a href="#"><i class="fas fa-copyright text-light me-2"></i>Fruitables
+                    <span class="text-light"><a href="#"><i class="fas fa-copyright text-light me-2"></i>T-Sports
                             shop</a>, Mọi quyền được bảo lưu.</span>
                 </div>
             </div>

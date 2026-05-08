@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Fruitables - Vegetable Website Template</title>
+    <title>T-Sports</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
@@ -234,13 +234,13 @@
                                 <div class="mb-3" style="display: none;">
                                     <div class="form-group">
                                         <label>Id:</label>
-                                        <input class="form-control" type="text" name="cartDetails[{{ $index }}][id]"
+                                        <input class="form-control" type="text" name="cartDetails[{{ $loop->index }}][id]"
                                             value="{{ $cartDetail->id }}">
                                     </div>
                                     <div class="form-group">
                                         <label>Quantity:</label>
                                         <input class="form-control" type="text"
-                                            name="cartDetails[{{ $index }}][quantity]"
+                                            name="cartDetails[{{ $loop->index }}][quantity]"
                                             value="{{ $cartDetail->cartDetails_quantity }}">
                                     </div>
                                     <input id="cartDetails{{ $loop->index }}-checkbox" value="1"
@@ -250,7 +250,7 @@
                                 </div>
                                 @endforeach
                             </div>
-                            <button id="clickOrder"
+                            <button id="clickOrder" type="submit"
                                 class="btn border-secondary rounded-pill px-4 py-3 text-primary text-uppercase mb-4 ms-4">
                                 Xác nhận đặt hàng
                             </button>

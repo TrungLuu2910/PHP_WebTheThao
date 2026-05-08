@@ -3,10 +3,10 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Fruitables - Vegetable Website Template</title>
+    <title>T-Sports</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="sports, apparel, clothing, athletic" name="keywords">
+    <meta content="T-Sports - Quần áo thể thao cao cấp" name="description">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="_csrf_header" content="X-CSRF-TOKEN">
 
@@ -85,8 +85,8 @@
         <div class="container py-5">
             <div class="row g-5 align-items-center">
                 <div class="col-md-12 col-lg-7">
-                    <h4 class="mb-3 text-secondary">Thực phẩm hữu cơ 100%</h4>
-                    <h1 class="mb-5 display-3 text-primary">Rau củ quả hữu cơ & Thực phẩm</h1>
+                    <h4 class="mb-3 text-secondary">Bứt phá cùng T-Sports</h4>
+                    <h1 class="mb-5 display-3 text-primary">Đánh thức bản lĩnh nhà vô địch <i class="fas fa-trophy"></i></h1>
                     <div class="position-relative mx-auto">
                     </div>
                 </div>
@@ -94,15 +94,16 @@
                     <div id="carouselId" class="carousel slide position-relative" data-bs-ride="carousel">
                         <div class="carousel-inner" role="listbox">
                             <div class="carousel-item active rounded">
-                                <img src="../img/hero-img-1.png" class="img-fluid w-100 h-100 bg-secondary rounded"
-                                    alt="First slide">
-                                <a href="#" class="btn px-4 py-2 text-white rounded">Fruites</a>
+                                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211" class="img-fluid w-100 h-100 bg-secondary rounded"
+                                    alt="Red Sports">
+                                <a href="#" class="btn px-4 py-2 text-white rounded">Apparel</a>
                             </div>
                             <div class="carousel-item rounded">
-                                <img src="../img/hero-img-2.jpg" class="img-fluid w-100 h-100 rounded"
-                                    alt="Second slide">
-                                <a href="#" class="btn px-4 py-2 text-white rounded">Vesitables</a>
+                                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" class="img-fluid w-100 h-100 rounded"
+                                    alt="Red Shoes">
+                                <a href="#" class="btn px-4 py-2 text-white rounded">Shoes</a>
                             </div>
+                            
                         </div>
                         <button class="carousel-control-prev" type="button" data-bs-target="#carouselId"
                             data-bs-slide="prev">
@@ -123,20 +124,20 @@
 
 
 
-    <!-- Fruits Shop Start-->
+    <!-- Sports Shop Start-->
     <div class="container-fluid fruite">
         <div class="container py-5">
             <div class="tab-class text-center">
                 <div class="row g-4">
                     <div class="col-lg-4 text-start">
-                        <h1>Tất cả sản phẩm</h1>
+                        <h1 style="font-size: 1.5rem; min-width: 0;">Tất cả sản phẩm thể thao</h1>
                     </div>
                     <div class="col-lg-8 text-end">
                         <ul class="nav nav-pills d-inline-flex text-center mb-5">
                             <li class="nav-item">
                                 <a class="d-flex m-2 py-2 bg-light rounded-pill active" data-bs-toggle="pill"
                                     href="#tab-1">
-                                    <span class="text-dark" style="width: 130px;">All Products</span>
+                                    <span class="text-dark" style="width: 130px;">All Sports Products</span>
                                 </a>
                             </li>
                         </ul>
@@ -156,7 +157,7 @@
                                                         class="img-fluid w-100 rounded-top" alt="">
                                                 </div>
                                                 <div class="text-white bg-secondary px-3 py-1 rounded position-absolute"
-                                                    style="top: 10px; left: 10px;">Fruits</div>
+                                                    style="top: 10px; left: 10px;">{{ $product->product_factory }}</div>
                                                 <div class="p-4 border border-secondary border-top-0 rounded-bottom">
                                                     <h4 style="font-size: 15px;">
                                                         <a href="/product/{{ $product->id }}"
@@ -190,7 +191,7 @@
             </div>
         </div>
     </div>
-    <!-- Fruits Shop End-->
+    <!-- Sports Shop End-->
 
 
 
@@ -205,8 +206,8 @@
                             <img src="{{ asset('storage/products/' . $product->product_image_url) }}"
                                 class="img-fluid w-100 rounded-top" alt="">
                         </div>
-                        <div class="text-white bg-primary px-3 py-1 rounded position-absolute"
-                            style="top: 10px; right: 10px;">Vegetable</div>
+                            <div class="text-white bg-primary px-3 py-1 rounded position-absolute"
+                                style="top: 10px; right: 10px;">{{ $product->product_factory }}</div>
                         <div class="p-4 rounded-bottom">
                             <h4>{{ $product->product_name }}</h4>
                             <p>{{ $product->product_shortDesc }}</p>

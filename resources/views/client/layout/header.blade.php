@@ -19,7 +19,7 @@
                 style="padding: 0.1rem 0.5rem; min-height: 42px;">
 
                 <a href="/" class="navbar-brand">
-                    <h1 class="text-primary display-6">Fruitables</h1>
+                    <h1 class="text-primary display-6">T-Sports</h1>
                 </a>
                 <button class="navbar-toggler py-2 px-3" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarCollapse">

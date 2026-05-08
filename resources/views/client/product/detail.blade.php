@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Fruitables - Vegetable Website Template</title>
+    <title>T-Sports</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
@@ -293,7 +293,7 @@
                                     class="img-fluid w-100 rounded-top" alt="">
                             </div>
                             <div class="text-white bg-primary px-3 py-1 rounded position-absolute"
-                                style="top: 10px; right: 10px;">Vegetable</div>
+                                style="top: 10px; right: 10px;">{{ $product->product_factory }}</div>
                             <div class="p-4 pb-0 rounded-bottom">
                                 <h4><a href="/product/{{ $product->id }}" class="text-decoration-none text-dark">
                                         {{ $product->product_name }}

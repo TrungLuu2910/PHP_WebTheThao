@@ -412,31 +412,31 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`id`, `product_name`, `product_detailDesc`, `product_shortDesc`, `product_price`, `product_factory`, `product_target`, `product_type`, `product_quantity`, `product_image_url`, `created_at`, `updated_at`, `star`) VALUES
-(1, 'Quả sầu riêng', 'Sầu riêng Thái, cơm vàng đậm, mùi thơm nồng, hạt lép.', 'Sầu riêng Thái.', 100000.00, 'FoodMap', 'Ăn tươi - làm bánh', 'Trái cây tươi', 100, '1.jpg', NULL, NULL, 5),
-(2, 'Táo đỏ Mỹ', 'Táo nhập khẩu Mỹ, quả to, vị ngọt, giòn, giàu dinh dưỡng.', 'Táo Mỹ giòn, ngọt.', 120000.00, 'Vinfruits', 'Ăn tươi', 'Trái cây nhập khẩu', 80, '2.jpg', NULL, NULL, 5),
-(3, 'Cam sành Việt Nam', 'Cam sành nhiều nước, vị ngọt thanh, chứa nhiều vitamin C.', 'Cam sành mọng nước.', 70000.00, 'Nông trại Việt', 'Ăn tươi - vắt nước', 'Trái cây nội địa', 90, '3.jpg', NULL, NULL, 5),
-(4, 'Chuối Laba', 'Chuối đặc sản Lâm Đồng, quả to, thơm ngon, ngọt đậm.', 'Chuối Laba ngọt.', 50000.00, 'Nông trại Đà Lạt', 'Ăn tươi - làm bánh', 'Trái cây nội địa', 120, '4.jpg', NULL, NULL, 5),
-(5, 'Xoài cát Hòa Lộc', 'Xoài Hòa Lộc ngọt đậm, thịt dẻo, hương thơm đặc trưng.', 'Xoài Hòa Lộc ngọt.', 140000.00, 'VietGAP', 'Ăn tươi - sinh tố', 'Trái cây nội địa', 60, '5.jpg', NULL, NULL, 5),
-(6, 'Bưởi da xanh', 'Bưởi da xanh múi to, không hạt, vị ngọt thanh mát.', 'Bưởi da xanh ngon.', 90000.00, 'Bến Tre Fruits', 'Ăn tươi - làm salad', 'Trái cây nội địa', 75, '6.jpg', NULL, NULL, 5),
-(7, 'Dưa hấu ruột đỏ', 'Dưa hấu ruột đỏ, vỏ mỏng, ngọt mát, trồng theo tiêu chuẩn sạch.', 'Dưa hấu đỏ, ngọt.', 40000.00, 'Farm Fresh', 'Ăn tươi - ép nước', 'Trái cây nội địa', 110, '7.jpg', NULL, NULL, 5),
-(8, 'Lê Hàn Quốc', 'Lê nhập khẩu Hàn Quốc, quả to, vị ngọt mát, nhiều nước.', 'Lê Hàn Quốc ngọt.', 150000.00, 'KoreaFruit', 'Ăn tươi', 'Trái cây nhập khẩu', 50, '8.jpg', NULL, NULL, 5),
-(9, 'Nho Mỹ không hạt', 'Nho Mỹ quả to, vỏ mỏng, vị ngọt đậm, giàu dinh dưỡng.', 'Nho Mỹ không hạt.', 200000.00, 'USA Fruit', 'Ăn tươi - làm bánh', 'Trái cây nhập khẩu', 40, '9.jpg', NULL, NULL, 5),
-(10, 'Mít Thái', 'Mít Thái siêu ngọt, múi to, vàng óng, giàu vitamin.', 'Mít Thái thơm, ngọt.', 60000.00, 'Nông sản Việt', 'Ăn tươi', 'Trái cây nội địa', 95, '10.jpg', NULL, NULL, 5),
-(11, 'Dâu tây Đà Lạt', 'Dâu tây đỏ mọng, vị chua ngọt tự nhiên, trồng công nghệ cao.', 'Dâu Đà Lạt đỏ mọng.', 250000.00, 'FreshFarm', 'Ăn tươi - làm bánh', 'Trái cây nội địa', 35, '11.jpg', NULL, NULL, 5),
-(12, 'Sầu riêng Ri6', 'Sầu riêng Ri6, cơm vàng đậm, hạt lép, vị béo ngọt.', 'Sầu riêng Ri6 béo.', 300000.00, 'Bến Tre Fruits', 'Ăn tươi - làm bánh', 'Trái cây nội địa', 25, '12.jpg', NULL, NULL, 5),
-(13, 'Ổi lê Đài Loan', 'Ổi lê Đài Loan, vỏ xanh, ruột trắng, giòn ngọt, ít hạt.', 'Ổi lê Đài Loan giòn.', 50000.00, 'Nông sản Việt', 'Ăn tươi', 'Trái cây nội địa', 85, '13.jpg', NULL, NULL, 5),
-(14, 'Chôm chôm nhãn', 'Chôm chôm nhãn vỏ mỏng, thịt trắng dày, vị ngọt.', 'Chôm chôm nhãn ngọt.', 80000.00, 'Miền Tây Fruits', 'Ăn tươi', 'Trái cây nội địa', 70, '14.jpg', NULL, NULL, 5),
-(15, 'Thanh long ruột đỏ', 'Thanh long ruột đỏ ngọt dịu, nhiều nước, tốt cho sức khỏe.', 'Thanh long ruột đỏ.', 70000.00, 'Bình Thuận Fruits', 'Ăn tươi - làm sinh tố', 'Trái cây nội địa', 90, '15.jpg', NULL, NULL, 5),
-(16, 'Dưa lưới Nhật', 'Dưa lưới Nhật Bản, vị ngọt thanh, thịt giòn, thơm nhẹ.', 'Dưa lưới Nhật.', 180000.00, 'Japan Fruits', 'Ăn tươi - ép nước', 'Trái cây nhập khẩu', 30, '16.jpg', NULL, NULL, 5),
-(17, 'Lựu đỏ Ấn Độ', 'Lựu đỏ nhập khẩu Ấn Độ, hạt mọng nước, vị ngọt thanh.', 'Lựu đỏ Ấn Độ.', 130000.00, 'Indian Fruits', 'Ăn tươi', 'Trái cây nhập khẩu', 55, '17.jpg', NULL, NULL, 5),
-(18, 'Mận hậu Sơn La', 'Mận hậu Sơn La, vỏ đỏ, vị chua nhẹ, ngọt thanh, giòn.', 'Mận hậu Sơn La.', 60000.00, 'Nông sản Việt', 'Ăn tươi', 'Trái cây nội địa', 100, '18.jpg', NULL, NULL, 5),
-(19, 'Bơ 034', 'Bơ 034 Lâm Đồng, vỏ xanh, cơm dẻo, vị béo ngậy, ít xơ.', 'Bơ 034 béo.', 80000.00, 'Đà Lạt Fruits', 'Ăn tươi - làm sinh tố', 'Trái cây nội địa', 85, '19.jpg', NULL, NULL, 5),
-(20, 'Măng cụt Thái', 'Măng cụt Thái, vỏ mỏng, ruột trắng, vị ngọt thanh.', 'Măng cụt Thái.', 120000.00, 'Thai Fruits', 'Ăn tươi', 'Trái cây nhập khẩu', 60, '20.jpg', NULL, NULL, 5),
-(21, 'Dứa (Thơm) Queen', 'Dứa Queen, ruột vàng, thơm ngọt, ít xơ, giàu vitamin C.', 'Dứa Queen thơm.', 40000.00, 'Nông sản Việt', 'Ăn tươi - làm nước ép', 'Trái cây nội địa', 95, '21.jpg', NULL, NULL, 5),
-(22, 'Việt quất Mỹ', 'Việt quất nhập Mỹ, quả nhỏ, giàu chất chống oxy hóa.', 'Việt quất Mỹ.', 280000.00, 'USA Fruits', 'Ăn tươi - làm bánh', 'Trái cây nhập khẩu', 45, '22.jpg', NULL, NULL, 5),
-(23, 'Mơ vàng', 'Mơ vàng, vị chua nhẹ, giòn, dùng làm ô mai, nước giải khát.', 'Mơ vàng giòn.', 50000.00, 'Nông sản Việt', 'Ăn tươi - làm ô mai', 'Trái cây nội địa', 90, '23.jpg', NULL, NULL, 5),
-(24, 'Hồng giòn Đà Lạt', 'Hồng giòn Đà Lạt, vỏ mỏng, thịt giòn, vị ngọt tự nhiên.', 'Hồng giòn Đà Lạt.', 70000.00, 'Đà Lạt Fruits', 'Ăn tươi', 'Trái cây nội địa', 75, '24.jpg', NULL, NULL, 5),
-(25, 'Mít tố nữ', 'Mít tố nữ, múi nhỏ, vị ngọt đậm, thơm đặc trưng.', 'Mít tố nữ thơm.', 60000.00, 'Miền Tây Fruits', 'Ăn tươi', 'Trái cây nội địa', 80, '25.jpg', NULL, NULL, 5);
+(1, 'Nike Air Zoom Pegasus', 'Giày chạy bộ nhẹ, êm và thoáng khí cho tập luyện hằng ngày.', 'Giày chạy êm, nhẹ.', 2390000.00, 'Nike', 'Chạy bộ', 'Giày thể thao', 100, 'sports-shoe.svg', NULL, NULL, 5),
+(2, 'Adidas Training Tee', 'Áo thun thể thao co giãn, thấm hút mồ hôi nhanh.', 'Áo tập thoáng mát.', 890000.00, 'Adidas', 'Tập luyện', 'Áo thể thao', 80, 'sports-shirt.svg', NULL, NULL, 5),
+(3, 'Puma Run Shorts', 'Quần short thể thao thoải mái, phù hợp chạy bộ và gym.', 'Quần short co giãn.', 650000.00, 'Puma', 'Chạy bộ', 'Quần thể thao', 90, 'sports-gear.svg', NULL, NULL, 5),
+(4, 'Under Armour Hoodie', 'Áo khoác thể thao giữ ấm nhẹ, phù hợp khởi động và di chuyển.', 'Áo khoác thể thao.', 1590000.00, 'Under Armour', 'Tập luyện', 'Áo thể thao', 120, 'sports-shirt.svg', NULL, NULL, 5),
+(5, 'Asics Gel-Kayano', 'Giày chạy bộ ổn định, đệm tốt, phù hợp quãng đường dài.', 'Giày chạy bền bỉ.', 3290000.00, 'Asics', 'Chạy bộ', 'Giày thể thao', 60, 'sports-shoe.svg', NULL, NULL, 5),
+(6, 'Reebok Training Bag', 'Túi đựng đồ tập rộng rãi, tiện mang đến phòng gym.', 'Túi tập tiện dụng.', 720000.00, 'Reebok', 'Phụ kiện', 'Phụ kiện thể thao', 75, 'sports-bag.svg', NULL, NULL, 5),
+(7, 'New Balance Fresh Foam', 'Giày chạy bộ êm chân, trọng lượng nhẹ, ôm chân tốt.', 'Giày chạy êm ái.', 2590000.00, 'New Balance', 'Chạy bộ', 'Giày thể thao', 110, 'sports-shoe.svg', NULL, NULL, 5),
+(8, 'Decathlon Domyos Legging', 'Quần legging tập luyện co giãn, hỗ trợ vận động linh hoạt.', 'Quần tập co giãn.', 540000.00, 'Decathlon', 'Tập luyện', 'Quần thể thao', 50, 'sports-gear.svg', NULL, NULL, 5),
+(9, 'Nike Dri-FIT Cap', 'Mũ thể thao nhẹ, thoáng khí, chống nắng khi vận động ngoài trời.', 'Mũ thể thao nhẹ.', 420000.00, 'Nike', 'Phụ kiện', 'Phụ kiện thể thao', 40, 'sports-gear.svg', NULL, NULL, 5),
+(10, 'Adidas Predator Ball', 'Bóng đá độ nảy chuẩn, phù hợp tập luyện và thi đấu sân cỏ.', 'Bóng đá chuẩn.', 890000.00, 'Adidas', 'Bóng đá', 'Bóng thể thao', 95, 'sports-ball.svg', NULL, NULL, 5),
+(11, 'Puma DryCELL Jersey', 'Áo đấu thoáng khí, nhẹ, phù hợp bóng đá và chạy bộ.', 'Áo đấu thể thao.', 990000.00, 'Puma', 'Thi đấu', 'Áo thể thao', 35, 'sports-shirt.svg', NULL, NULL, 5),
+(12, 'Mizuno Wave Rider', 'Giày chạy bộ linh hoạt, đệm tốt, hỗ trợ sải chân ổn định.', 'Giày chạy linh hoạt.', 2990000.00, 'Mizuno', 'Chạy bộ', 'Giày thể thao', 25, 'sports-shoe.svg', NULL, NULL, 5),
+(13, 'Under Armour Compression Top', 'Áo ôm thể thao hỗ trợ cơ bắp, thoát mồ hôi nhanh.', 'Áo nén tập luyện.', 1190000.00, 'Under Armour', 'Tập luyện', 'Áo thể thao', 85, 'sports-shirt.svg', NULL, NULL, 5),
+(14, 'Reebok Nano X', 'Giày training đa năng, phù hợp squat, cardio và tập sức mạnh.', 'Giày training đa năng.', 2690000.00, 'Reebok', 'Gym', 'Giày thể thao', 70, 'sports-shoe.svg', NULL, NULL, 5),
+(15, 'Lining Badminton Racket', 'Vợt cầu lông cân bằng tốt, dễ kiểm soát và tạo lực đánh.', 'Vợt cầu lông.', 1490000.00, 'Lining', 'Cầu lông', 'Dụng cụ thể thao', 90, 'sports-racket.svg', NULL, NULL, 5),
+(16, 'Yonex Court Shoes', 'Giày cầu lông bám sân tốt, hỗ trợ đổi hướng nhanh.', 'Giày cầu lông.', 2190000.00, 'Yonex', 'Cầu lông', 'Giày thể thao', 30, 'sports-shoe.svg', NULL, NULL, 5),
+(17, 'Nike Grip Gloves', 'Găng tay tập gym tăng độ bám, hỗ trợ bảo vệ bàn tay.', 'Găng tay tập gym.', 390000.00, 'Nike', 'Phụ kiện', 'Phụ kiện thể thao', 55, 'sports-gear.svg', NULL, NULL, 5),
+(18, 'Adidas Backpack', 'Balo thể thao gọn nhẹ, nhiều ngăn, phù hợp đi tập và đi học.', 'Balo thể thao.', 1090000.00, 'Adidas', 'Phụ kiện', 'Phụ kiện thể thao', 100, 'sports-bag.svg', NULL, NULL, 5),
+(19, 'Puma Sports Bra', 'Áo bra thể thao hỗ trợ tốt, thoải mái cho các buổi tập.', 'Áo bra thể thao.', 790000.00, 'Puma', 'Tập luyện', 'Áo thể thao', 85, 'sports-shirt.svg', NULL, NULL, 5),
+(20, 'Asics Track Jacket', 'Áo khoác chạy bộ nhẹ, chống gió, dễ mặc khi khởi động.', 'Áo khoác chạy bộ.', 1690000.00, 'Asics', 'Chạy bộ', 'Áo thể thao', 60, 'sports-shirt.svg', NULL, NULL, 5),
+(21, 'New Balance Run Shorts', 'Quần chạy bộ nhẹ, thoáng, không bám dính khi vận động.', 'Quần chạy nhẹ.', 690000.00, 'New Balance', 'Chạy bộ', 'Quần thể thao', 95, 'sports-gear.svg', NULL, NULL, 5),
+(22, 'Decathlon Yoga Mat', 'Thảm tập yoga chống trượt, êm và dễ cuộn gọn.', 'Thảm tập yoga.', 450000.00, 'Decathlon', 'Yoga', 'Dụng cụ thể thao', 45, 'sports-gear.svg', NULL, NULL, 5),
+(23, 'Mizuno Shin Guards', 'Ốp bảo vệ ống chân, phù hợp bóng đá và các buổi tập đối kháng.', 'Ốp bảo vệ chân.', 520000.00, 'Mizuno', 'Bóng đá', 'Phụ kiện thể thao', 90, 'sports-gear.svg', NULL, NULL, 5),
+(24, 'Under Armour Training Pants', 'Quần dài thể thao co giãn, phù hợp tập gym và đi lại.', 'Quần dài thể thao.', 1290000.00, 'Under Armour', 'Tập luyện', 'Quần thể thao', 75, 'sports-gear.svg', NULL, NULL, 5),
+(25, 'Nike Performance Socks', 'Tất thể thao bền, thoáng khí, hỗ trợ luyện tập hàng ngày.', 'Tất thể thao bền.', 240000.00, 'Nike', 'Phụ kiện', 'Phụ kiện thể thao', 80, 'sports-gear.svg', NULL, NULL, 5);
 
 -- --------------------------------------------------------
 
@@ -565,7 +565,7 @@ INSERT INTO `users` (`id`, `user_name`, `user_email`, `user_password`, `user_pho
 (3, 'User Account', 'user@gmail.com', '$2y$10$0QX0lZXtx/i6Td.qRZB8DusIw1jcqWt8ETTgM8gWR/5RThWK.04vC', '0345678912', 'default-google.png', 3, NULL, NULL, 'TP HCM', NULL, NULL),
 (23, 'Hoang Tan dung', 'test@gmail.com', '$2y$10$QOMnxMd77O8fFwCznwGOU.WduNZzflmQ.yjEUmzm4KO8NscIbkE2m', '0123456789', 'M90i6FdoVaJXoWSBhqsdIKDm16cwpTXz9NxUNN0q.png', 3, '2025-03-18 12:06:39', '2025-04-16 20:12:27', 'HA NOI', NULL, NULL),
 (31, 'HOÀNG TẤN DŨNG', 'dungakaishi900@gmail.com', '$2y$10$lfMMzZDYJjW2/IiF3WAih.jxV4acRB1bPqD3TfroCrztGjDu9Nuh6', NULL, '2bYEheZx5h74kFilqAR0.jpg', 3, '2025-04-15 13:57:47', '2025-04-15 13:57:47', NULL, 'GOOGLE', '115133837947112457243'),
-(32, 'Thiệu Đoàn', 'doanquangthieu9c@gmail.com', '$2y$10$0Tu1afnbvTJEdUkt/IRBk.msPSfv20KgrkkL551sdqMu.rJOBa7vK', NULL, 'm8PnTpdYxZhnHrljmNZQlEI2HYo8vfTiKt83fUBB.jpg', 3, '2025-05-09 01:08:44', '2025-05-09 01:09:06', NULL, 'GOOGLE', '108632092929886611113');
+(32, 'Thiệu Đoàn', 'doanquangthieu9c@gmail.com', '$2y$10$0Tu1afnbvTJEdUkt/IRBk.msPSfv20KgrkkL551sdqMu.rJOBa7vK', NULL, 'O71FHktpoitAkV3rG5tVM7ltfN8gCKFyQW1XaVRT.jpg', 3, '2025-05-09 01:08:44', '2025-05-09 01:09:06', NULL, 'GOOGLE', '108632092929886611113');
 
 -- --------------------------------------------------------
 

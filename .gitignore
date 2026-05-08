@@ -7,6 +7,7 @@
 .env
 .env.backup
 .env.production
+.env.local
 .phpunit.result.cache
 Homestead.json
 Homestead.yaml
@@ -16,3 +17,10 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+storage/logs/
+bootstrap/cache/
+.env.testing

@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Fruitables - Vegetable Website Template</title>
+    <title>T-Sports</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
@@ -98,7 +98,7 @@
 
 
 
-    <!-- Fruits Shop Start-->
+    <!-- Sports Shop Start-->
     <div style="margin-top: -30px;" class="container-fluid fruite py-5">
         <div class="container py-5">
             <div class="row g-4 mt-5">
@@ -114,77 +114,100 @@
                                             <div class="mb-2"><b>Hãng sản xuất</b></div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-1"
-                                                    value="FoodMap">
-                                                <label class="form-check-label" for="factory-1">FoodMap</label>
+                                                    value="Nike">
+                                                <label class="form-check-label" for="factory-1">Nike</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-2"
-                                                    value="Vinfruits">
-                                                <label class="form-check-label" for="factory-2">Vinfruits</label>
+                                                    value="Adidas">
+                                                <label class="form-check-label" for="factory-2">Adidas</label>
                                             </div>
 
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-3"
-                                                    value="Nông trại Việt">
-                                                <label class="form-check-label" for="factory-3">Nông trại Việt</label>
+                                                    value="Puma">
+                                                <label class="form-check-label" for="factory-3">Puma</label>
                                             </div>
 
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-4"
-                                                    value="Nông trại Đà Lạt">
-                                                <label class=" form-check-label" for="factory-4">Nông trại Đà Lạt
+                                                    value="Under Armour">
+                                                <label class=" form-check-label" for="factory-4">Under Armour
                                                 </label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-5"
-                                                    value="VietGAP">
-                                                <label class="form-check-label" for="factory-5">VietGAP</label>
+                                                    value="Asics">
+                                                <label class="form-check-label" for="factory-5">Asics</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-6"
-                                                    value="Bến Tre Fruits">
-                                                <label class="form-check-label" for="factory-6">Bến Tre Fruits</label>
+                                                    value="New Balance">
+                                                <label class="form-check-label" for="factory-6">New Balance</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-7"
-                                                    value="Japan Fruits">
-                                                <label class="form-check-label" for="factory-6">Japan Fruits</label>
+                                                    value="Reebok">
+                                                <label class="form-check-label" for="factory-7">Reebok</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-8"
-                                                    value="USA Fruits">
-                                                <label class="form-check-label" for="factory-6">USA Fruits</label>
+                                                    value="Mizuno">
+                                                <label class="form-check-label" for="factory-8">Mizuno</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-9"
-                                                    value="Đà Lạt Fruits">
-                                                <label class="form-check-label" for="factory-6">Đà Lạt Fruits</label>
+                                                    value="Yonex">
+                                                <label class="form-check-label" for="factory-9">Yonex</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-10"
-                                                    value="Miền Tây Fruits">
-                                                <label class="form-check-label" for="factory-6">Miền Tây Fruits</label>
+                                                    value="Decathlon">
+                                                <label class="form-check-label" for="factory-10">Decathlon</label>
                                             </div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="factory-11"
-                                                    value="FreshFarm">
-                                                <label class="form-check-label" for="factory-6">FreshFarm</label>
+                                                    value="Lining">
+                                                <label class="form-check-label" for="factory-11">Lining</label>
                                             </div>
 
                                         </div>
                                         <div class="col-12" id="typeFilter">
-                                            <div class="mb-2"><b>loại trái cây</b></div>
+                                            <div class="mb-2"><b>Loại sản phẩm</b></div>
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="type-1"
-                                                    value="Trái cây nhập khẩu">
-                                                <label class="form-check-label" for="type-1">Trái cây nhập
-                                                    khẩu</label>
+                                                    value="Giày thể thao">
+                                                <label class="form-check-label" for="type-1">Giày thể thao</label>
                                             </div>
 
                                             <div class="form-check form-check-inline">
                                                 <input class="form-check-input" type="checkbox" id="type-2"
-                                                    value="Trái cây nội địa">
-                                                <label class="form-check-label" for="type-2">Trái cây nội địa</label>
+                                                    value="Áo thể thao">
+                                                <label class="form-check-label" for="type-2">Áo thể thao</label>
+                                            </div>
+
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="type-3"
+                                                    value="Quần thể thao">
+                                                <label class="form-check-label" for="type-3">Quần thể thao</label>
+                                            </div>
+
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="type-4"
+                                                    value="Phụ kiện thể thao">
+                                                <label class="form-check-label" for="type-4">Phụ kiện thể thao</label>
+                                            </div>
+
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="type-5"
+                                                    value="Dụng cụ thể thao">
+                                                <label class="form-check-label" for="type-5">Dụng cụ thể thao</label>
+                                            </div>
+
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="type-6"
+                                                    value="Bóng thể thao">
+                                                <label class="form-check-label" for="type-6">Bóng thể thao</label>
                                             </div>
                                         </div>
                                         <div class="col-12" id="priceFilter">
@@ -322,7 +345,7 @@
                                                 class="img-fluid w-100 rounded-top" alt="">
                                         </div>
                                         <div class="text-white bg-secondary px-3 py-1 rounded position-absolute"
-                                            style="top: 10px; left: 10px;">Fruits</div>
+                                            style="top: 10px; left: 10px;">{{ $product->product_factory }}</div>
                                         <div class="p-4 border border-secondary border-top-0 rounded-bottom">
                                             <h4><a href="/product/{{ $product->id }}"
                                                     class="text-decoration-none text-dark">
@@ -351,7 +374,7 @@
             </div>
         </div>
     </div>
-    <!-- Fruits Shop End-->
+    <!-- Sports Shop End-->
 
 
     @extends('client.layout.footer')

@@ -1,4 +1,32 @@
 
+/*** Custom Color Override - Red Theme ***/
+:root {
+  --bs-primary: #d94140;
+  --bs-primary-rgb: 217, 65, 64;
+}
+
+.text-primary {
+  color: #d94140 !important;
+}
+
+.bg-primary {
+  background-color: #d94140 !important;
+}
+
+.btn-primary {
+  background-color: #d94140 !important;
+  border-color: #d94140 !important;
+}
+
+.btn-primary:hover {
+  background-color: #b83534 !important;
+  border-color: #b83534 !important;
+}
+
+.navbar-brand {
+  color: #d94140 !important;
+}
+
 /*** Spinner Start ***/
 #spinner {
     opacity: 0;
@@ -178,7 +206,7 @@
 
 /*** Hero Header ***/
 .hero-header {
-    background: linear-gradient(rgba(248, 223, 173, 0.1), rgba(248, 223, 173, 0.1)), url(../img/hero-img.jpg);
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://images.unsplash.com/photo-1708577907839-1240466aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080');
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;

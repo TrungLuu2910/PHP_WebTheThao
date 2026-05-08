@@ -204,7 +204,7 @@
     $('.orderCart input').on('click', function () {
         const index = $(this).attr("data-cart-detail-index");
         const isChecked = $(this).is(':checked');
-        const el = document.getElementById(`cartDetails${index}.checkbox`);
+        const el = document.getElementById(`cartDetails${index}-checkbox`);
         if (el) {
             $(el).prop('checked', isChecked).val(isChecked ? 1 : 0);
         }

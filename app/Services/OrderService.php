@@ -68,9 +68,11 @@ class OrderService
 
     public function getOrdersByUserId($userId)
     {
-        return Order::with('orderDetails')
-                    ->where('user_id', $userId)
-                    ->get();
+       return Order::with('orderDetails')
+            ->where('user_id', $userId)
+            ->orderBy('id', 'desc')
+            ->get();
+
     }
 
     public function handleUpdateOrder($status ,$id)
@@ -159,8 +161,5 @@ class OrderService
 
     return $order;
 }
-
-
-
 
 }

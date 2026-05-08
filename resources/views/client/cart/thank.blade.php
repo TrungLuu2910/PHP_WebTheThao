@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Fruitables - Vegetable Website Template</title>
+    <title>T-Sports</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
     <meta content="" name="description">
@@ -88,7 +88,7 @@
                     <i style="font-size: 120px;" class="far fa-smile"></i>
                     <h1 class="display-3">Đặt hàng thành công</h1>
                     <h1 class="mb-4">Cảm ơn bạn đã mua hàng</h1>
-                    <p class="mb-4">Fruitables - Uy tín - chất lượng</p>
+                    <p class="mb-4">T-Sports - Uy tín - chất lượng</p>
                     <a class="btn border-secondary rounded-pill py-3 px-5" href="/">Go Back To Home</a>
                 </div>
             </div>
