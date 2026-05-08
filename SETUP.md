@@ -1,4 +1,4 @@
-# 🛠️ Hướng dẫn Setup - Fruitables Laravel Shop
+# 🛠️ Hướng dẫn Setup - Sports Laravel Shop
 
 ## 📋 Yêu cầu
 
@@ -117,7 +117,7 @@ docker-compose down -v
 ### MySQL Database
 - **Host:** mysql-db
 - **Port:** 3306
-- **Database:** fruitshop
+- **Database:** sports
 - **Username:** root
 - **Password:** (empty)
 
